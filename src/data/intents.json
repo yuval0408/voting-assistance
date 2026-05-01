@@ -1,0 +1,26 @@
+[
+  {
+    "keywords": ["register", "enroll", "form 6"],
+    "response": "To register as a voter in India, you need to fill Form 6. You can do this online at the Voter Service Portal (https://voters.eci.gov.in/)."
+  },
+  {
+    "keywords": ["nota", "none of the above", "no candidate"],
+    "response": "NOTA stands for 'None of the Above'. It's an option on the electronic voting machine (EVM) that allows you to express disapproval of all candidates in your constituency."
+  },
+  {
+    "keywords": ["when", "election date", "timeline", "dates"],
+    "response": "Election dates vary by state and constituency. General phases include Registration, Campaigning, Voting, and Counting. Always check the official Election Commission of India (ECI) website for your specific dates."
+  },
+  {
+    "keywords": ["document", "id", "proof", "epic", "card", "aadhaar", "pan"],
+    "response": "You can vote using your Voter ID (EPIC). If you don't have it on voting day, you can use other approved photo IDs like Aadhaar Card, PAN Card, Driving License, or Passport, as long as your name is on the electoral roll."
+  },
+  {
+    "keywords": ["where", "booth", "polling station"],
+    "response": "You can find your polling booth on the Voter Service Portal or by using the 'Voter Helpline App' provided by the ECI."
+  },
+  {
+    "keywords": ["lost", "replacement", "duplicate"],
+    "response": "If you lost your Voter ID, you can apply for a duplicate one online by filling Form 8 on the Voter Service Portal."
+  }
+]
